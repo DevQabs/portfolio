@@ -65,14 +65,14 @@ export const DATA = {
     {
       company: '더블미디어 (Double Media)',
       href: '',
-      badges: ['매니저'],
+      badges: [],
       location: 'Seoul',
-      title: '플랫폼 개발팀 매니저 / Backend Engineer',
-      logoUrl: '',
+      title: 'Backend Engineer',
+      logoUrl: '/portfolio/doublemedia.png',
       start: 'Jul 2026',
       end: undefined,
       description:
-        '• 플랫폼 개발팀 매니저로 팀 리드\n• 라이브 스트리밍 플랫폼 내 결제·후원 도메인 개발\n• 영상 내 음원 추출 및 저작권 표기 기능 개발\n• MSA 전환 작업 주도\n• AI 기반 개발 체계 구축',
+        '• 라이브 스트리밍 플랫폼 내 결제·후원 도메인 개발\n• 영상 내 음원 추출 및 저작권 표기 기능 개발\n• MSA 전환 작업 주도\n• AI 기반 개발 체계 구축',
     },
     {
       company: '위하고 헬스케어 (Wehago Healthcare)',
@@ -80,7 +80,7 @@ export const DATA = {
       badges: ['팀장', '선임'],
       location: '더존비즈온 · Seoul',
       title: '팀장 / Backend Senior Engineer',
-      logoUrl: '',
+      logoUrl: '/portfolio/douzone.png',
       start: 'Jul 2023',
       end: 'Jun 2026',
       description:
@@ -92,7 +92,7 @@ export const DATA = {
       badges: ['팀장', '주임'],
       location: '더존비즈온 · Philippines',
       title: '팀장 / Backend Engineer',
-      logoUrl: '',
+      logoUrl: '/portfolio/douzone.png',
       start: 'Jan 2021',
       end: 'Jun 2023',
       description:
@@ -104,7 +104,7 @@ export const DATA = {
       badges: ['팀원', '주임'],
       location: '더존비즈온 · Seoul',
       title: 'Backend Engineer',
-      logoUrl: '',
+      logoUrl: '/portfolio/douzone.png',
       start: 'Jun 2020',
       end: 'Dec 2020',
       description:
@@ -114,9 +114,9 @@ export const DATA = {
       company: '현대종합특수강 MES/SCM',
       href: '',
       badges: ['팀원', '대리'],
-      location: '더존비즈온 · Pohang / China',
+      location: '(주)아토스 · Pohang / China',
       title: 'Software Engineer',
-      logoUrl: '',
+      logoUrl: '/portfolio/atos.png',
       start: 'Apr 2017',
       end: 'Jan 2020',
       description:
@@ -141,7 +141,7 @@ export const DATA = {
       active: true,
       description:
         '더블미디어의 라이브 스트리밍 플랫폼 백엔드 개발.\n\n- 영상 내 음원 추출 및 저작권 표기 기능 개발\n- 라이브 스트리밍 플랫폼 내 결제·후원 도메인 개발\n- MSA 전환 작업 주도\n- AI 기반 개발 체계 구축',
-      technologies: ['Java', 'Spring Boot', 'Kafka', 'MSA', 'AI', 'Docker'],
+      technologies: ['Kotlin', 'Spring Boot', 'MSA', 'AI'],
     },
     {
       title: '위하고 헬스케어 플랫폼',
