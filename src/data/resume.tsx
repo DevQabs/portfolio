@@ -1,5 +1,5 @@
 import { Icons } from '@/components/icons';
-import { HomeIcon, NotebookIcon } from 'lucide-react';
+import { HomeIcon } from 'lucide-react';
 import { Java } from '@/components/ui/svgs/java';
 import { SpringBoot } from '@/components/ui/svgs/springboot';
 import { Spring } from '@/components/ui/svgs/spring';
@@ -20,8 +20,8 @@ export const DATA = {
   locationLink: 'https://www.google.com/maps/place/Seoul',
   description: 'Backend 전문 · MSA 아키텍처 & 대용량 데이터 처리',
   summary:
-    '더존비즈온에서 웹 · 백엔드 개발을 담당하고 있습니다.\n\nT자형 인재를 추구하며 다양한 프로젝트를 팀장으로 리드했습니다.\n\n항상 프로젝트에 자부심을 가지고 책임감 있게 개발합니다.\n\n**🎖 자격증**\n\n- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/0926a6dc-0c6b-49d9-b44a-c088a6459dfe/public_url)\n- [Certified Kubernetes Administrator (CKA)](https://www.credly.com/badges/9eca1576-16bb-4b4a-bcf7-04f8a29c52b9/public_url)\n- 정보처리기사\n- 컴퓨터활용능력 1급',
-  avatarUrl: '/me.png',
+    '더블미디어에서 백엔드 개발을 담당하고 있습니다.\n\n항상 제가 맡은 업무에 자부심을 가지고 책임감을 가지고 개발하고자 합니다.\n\n**🎖 자격증**\n\n- [AWS Certified Solutions Architect – Associate](https://www.credly.com/badges/0926a6dc-0c6b-49d9-b44a-c088a6459dfe/public_url)\n- [Certified Kubernetes Administrator (CKA)](https://www.credly.com/badges/9eca1576-16bb-4b4a-bcf7-04f8a29c52b9/public_url)\n- 정보처리기사\n- 컴퓨터활용능력 1급',
+  avatarUrl: '/portfolio/me.png',
   skills: [
     { name: 'Java', icon: Java },
     { name: 'Spring Boot', icon: SpringBoot },
@@ -35,10 +35,7 @@ export const DATA = {
     { name: 'Elasticsearch', icon: Elasticsearch },
     { name: 'Docker', icon: Docker },
   ],
-  navbar: [
-    { href: '/', icon: HomeIcon, label: 'Home' },
-    { href: '/blog', icon: NotebookIcon, label: 'Blog' },
-  ],
+  navbar: [{ href: '/', icon: HomeIcon, label: 'Home' }],
   contact: {
     email: 'devqabs@gmail.com',
     tel: '',
@@ -55,12 +52,6 @@ export const DATA = {
         icon: Icons.linkedin,
         navbar: true,
       },
-      Blog: {
-        name: 'Blog',
-        url: 'https://always-intern.tistory.com/',
-        icon: Icons.globe,
-        navbar: true,
-      },
       email: {
         name: 'Send Email',
         url: 'mailto:devqabs@gmail.com',
@@ -72,14 +63,26 @@ export const DATA = {
 
   work: [
     {
+      company: '더블미디어 (Double Media)',
+      href: '',
+      badges: ['매니저'],
+      location: 'Seoul',
+      title: '플랫폼 개발팀 매니저 / Backend Engineer',
+      logoUrl: '',
+      start: 'Jul 2026',
+      end: undefined,
+      description:
+        '• 플랫폼 개발팀 매니저로 팀 리드\n• 라이브 스트리밍 플랫폼 내 결제·후원 도메인 개발\n• 영상 내 음원 추출 및 저작권 표기 기능 개발\n• MSA 전환 작업 주도\n• AI 기반 개발 체계 구축',
+    },
+    {
       company: '위하고 헬스케어 (Wehago Healthcare)',
-      href: 'https://www.wehagoh.com/',
+      href: 'https://www.wehago.com/',
       badges: ['팀장', '선임'],
       location: '더존비즈온 · Seoul',
       title: '팀장 / Backend Senior Engineer',
       logoUrl: '',
       start: 'Jul 2023',
-      end: undefined,
+      end: 'Jun 2026',
       description:
         '• MSA 아키텍처 설계 및 구축\n• Kafka CDC & Apache Flink 기반 실시간 데이터 집계\n• Elasticsearch 기반 검색 및 오류 수집 시스템 구현\n• Backend 공통 기능 및 프로세스 개발 총괄\n• Agile sprint 방식으로 개발 업무 진행\n• TDD 주도 개발 및 코드 리뷰로 서비스 코드 품질 개선 주도\n• EMR 도메인 전반 이해 및 적용\n• 바이브코딩 기반 AI 어플리케이션 구축',
     },
@@ -97,7 +100,7 @@ export const DATA = {
     },
     {
       company: '위하고 할일 (Wehago)',
-      href: 'https://www.wehago.com',
+      href: '',
       badges: ['팀원', '주임'],
       location: '더존비즈온 · Seoul',
       title: 'Backend Engineer',
@@ -109,7 +112,7 @@ export const DATA = {
     },
     {
       company: '현대종합특수강 MES/SCM',
-      href: 'https://www.douzone.com',
+      href: '',
       badges: ['팀원', '대리'],
       location: '더존비즈온 · Pohang / China',
       title: 'Software Engineer',
@@ -132,10 +135,19 @@ export const DATA = {
   ],
   projects: [
     {
-      title: '위하고 헬스케어 플랫폼',
-      href: 'https://www.wehagoh.com/',
-      dates: '2023.07 ~ 현재',
+      title: '더블미디어 라이브 스트리밍 플랫폼',
+      href: '',
+      dates: '2026.07 ~ 현재',
       active: true,
+      description:
+        '더블미디어의 라이브 스트리밍 플랫폼 백엔드 개발.\n\n- 영상 내 음원 추출 및 저작권 표기 기능 개발\n- 라이브 스트리밍 플랫폼 내 결제·후원 도메인 개발\n- MSA 전환 작업 주도\n- AI 기반 개발 체계 구축',
+      technologies: ['Java', 'Spring Boot', 'Kafka', 'MSA', 'AI', 'Docker'],
+    },
+    {
+      title: '위하고 헬스케어 플랫폼',
+      href: 'https://www.wehago.com/',
+      dates: '2023.07 ~ 2026.06',
+      active: false,
       description:
         '더존비즈온의 EMR(전자의무기록) 기반 헬스케어 플랫폼.\n\n- MSA 아키텍처 설계 및 구축\n- Kafka CDC & Apache Flink 활용 실시간 데이터 집계\n- Elasticsearch 기반 검색 및 오류 수집 시스템 구현\n- 팀장으로서 TDD 문화 도입 및 Agile sprint 방식 주도',
       technologies: [
@@ -161,7 +173,7 @@ export const DATA = {
     },
     {
       title: '위하고 할일 서비스',
-      href: 'https://www.wehago.com',
+      href: '',
       dates: '2020.06 ~ 2020.12',
       active: false,
       description:
@@ -170,7 +182,7 @@ export const DATA = {
     },
     {
       title: '현대종합특수강 MES/SCM',
-      href: 'https://www.douzone.com',
+      href: '',
       dates: '2017.04 ~ 2020.01',
       active: false,
       description:
@@ -178,5 +190,28 @@ export const DATA = {
       technologies: ['Java', 'Oracle', 'Xplatform', 'SCM', 'MES'],
     },
   ],
-  hackathons: [],
+  awards: [
+    {
+      title: '부산 해커톤 발제사상 수상',
+      dates: '',
+      location: '부산',
+      description: '부산 해커톤 발제사 부문 수상',
+      image: '',
+      links: [
+        {
+          title: '수상작 보러가기',
+          icon: <Icons.globe className='size-3' />,
+          href: 'https://codevodka.vercel.app/flow',
+        },
+      ],
+    },
+    {
+      title: '필리핀 국세청장(BIR Commissioner) 감사장 수상',
+      dates: '',
+      location: 'Philippines',
+      description: '필리핀 국세청(BIR) 프로젝트 구축 공로로 감사장 수상',
+      image: '',
+      links: [],
+    },
+  ],
 } as const;

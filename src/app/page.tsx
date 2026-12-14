@@ -5,10 +5,11 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { DATA } from '@/data/resume';
 import Link from 'next/link';
 import Markdown from 'react-markdown';
+import { ArrowUpRight } from 'lucide-react';
 import ContactSection from '@/components/section/contact-section';
 import ProjectsSection from '@/components/section/projects-section';
 import WorkSection from '@/components/section/work-section';
-import { ArrowUpRight } from 'lucide-react';
+import AwardsSection from '@/components/section/awards-section';
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -84,47 +85,32 @@ export default function Page() {
           <ProjectsSection />
         </BlurFade>
       </section>
+      <section id='awards'>
+        <BlurFade delay={BLUR_FADE_DELAY * 12}>
+          <AwardsSection />
+        </BlurFade>
+      </section>
       <section id='links'>
         <div className='flex min-h-0 flex-col gap-y-4'>
-          <BlurFade delay={BLUR_FADE_DELAY * 12}>
+          <BlurFade delay={BLUR_FADE_DELAY * 13}>
             <h2 className='text-xl font-bold'>Links</h2>
           </BlurFade>
-          <div className='flex flex-col gap-3'>
-            {[
-              {
-                title: '기술 블로그',
-                description: '개발 관련 글들을 작성하는 티스토리 블로그',
-                href: 'https://always-intern.tistory.com/',
-              },
-              {
-                title: 'Books',
-                description: '읽었던 책들 목록',
-                href: 'https://efficient-thyme-595.notion.site/8eaa1ed0a7714c389bdc7b835119e097?v=2b8a89839fed486b8b26a41ba79629bc',
-              },
-              {
-                title: 'Coding Standards',
-                description: '개발 시 지키는 코딩 규칙들',
-                href: 'https://efficient-thyme-595.notion.site/Coding-Standards-204430cfe73880c6b391fb8ed939d688',
-              },
-            ].map((link, idx) => (
-              <BlurFade key={link.href} delay={BLUR_FADE_DELAY * 13 + idx * 0.05}>
-                <Link
-                  href={link.href}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='flex items-center justify-between group rounded-lg border px-4 py-3 hover:bg-muted/50 transition-colors'
-                >
-                  <div className='flex flex-col gap-0.5'>
-                    <span className='font-medium text-sm flex items-center gap-1.5'>
-                      {link.title}
-                      <ArrowUpRight className='h-3.5 w-3.5 text-muted-foreground opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200' />
-                    </span>
-                    <span className='text-xs text-muted-foreground'>{link.description}</span>
-                  </div>
-                </Link>
-              </BlurFade>
-            ))}
-          </div>
+          <BlurFade delay={BLUR_FADE_DELAY * 14}>
+            <Link
+              href='https://efficient-thyme-595.notion.site/8eaa1ed0a7714c389bdc7b835119e097?v=2b8a89839fed486b8b26a41ba79629bc'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='flex items-center justify-between group rounded-lg border px-4 py-3 hover:bg-muted/50 transition-colors'
+            >
+              <div className='flex flex-col gap-0.5'>
+                <span className='font-medium text-sm flex items-center gap-1.5'>
+                  Books
+                  <ArrowUpRight className='h-3.5 w-3.5 text-muted-foreground opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200' />
+                </span>
+                <span className='text-xs text-muted-foreground'>읽었던 책들 목록</span>
+              </div>
+            </Link>
+          </BlurFade>
         </div>
       </section>
       <section id='contact'>
